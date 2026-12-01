@@ -45,8 +45,8 @@ const Footer = () => {
   }
 
   return (
-    <footer className="shrink-0 border-t border-white/[0.06] px-3 pb-4 pt-3">
-      <div className="rounded-[22px] border border-white/[0.08] bg-white/[0.04] p-2 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] backdrop-blur-xl">
+    <footer className="shrink-0 border-t border-white/6 px-3 pb-4 pt-3">
+      <div className="rounded-[22px] border border-white/8 bg-white/4 p-2 shadow-[inset_0_1px_0_rgba(255,255,255,0.05)] backdrop-blur-xl">
         {/* Account row */}
         <div className="flex min-w-0 items-center gap-3 rounded-2xl px-2 py-2">
           <div className="relative flex h-10 w-10 shrink-0 items-center justify-center rounded-[14px] border border-white/[0.1] bg-gradient-to-br from-white/[0.14] to-white/[0.035] text-sm font-semibold text-white shadow-[inset_0_1px_0_rgba(255,255,255,0.1)]">
